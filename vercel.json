@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/assets/graphics/:file",
+      "destination": "/api/graphic?file=:file"
+    }
+  ]
+}
